@@ -1,0 +1,933 @@
+# Swahili translation of gnome-settings-daemon.
+# Copyright (C) 2024 Free Software Foundation, Inc.
+# This file is distributed under the same license as the gnome-settings-daemon package.
+# Martin M. K. <martinkimu@gmail.com>, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-settings-daemon HEAD\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2008-09-22 00:13+0200\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Martin M. K. <martinkimu@gmail.com>\n"
+"Language-Team: Swahili <translation-team-sw@lists.sourceforge.net>\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:1
+msgid "Binding to eject an optical disk."
+msgstr "Kifungo cha kutokana na diski ya optika."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:2
+msgid "Binding to launch the calculator."
+msgstr "Kifungo cha kuzindua kikokotoo."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:3
+msgid "Binding to launch the email client."
+msgstr "Kifungo cha kuzindua mteja wa barua pepe."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:4
+msgid "Binding to launch the help browser."
+msgstr "Kifungo cha kuzindua kivinjari cha msaada."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:5
+msgid "Binding to launch the media player."
+msgstr "Kifungo cha kuzindua mchezaji wa midia."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:6
+msgid "Binding to launch the search tool."
+msgstr "Kifungo cha kuzindua chombo cha utafutaji."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:7
+msgid "Binding to launch the web browser."
+msgstr "Kifungo cha kuzindua kivinjari ya wavuti."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:8
+msgid "Binding to lock the screen."
+msgstr "Kifungocha kufunga skrini."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:9
+msgid "Binding to log out."
+msgstr "Kifungo cha kutoka."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:10
+msgid "Binding to lower the system volume."
+msgstr "Kifungo cha kupunguza sauti ya mfumo."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:11
+msgid "Binding to mute the system volume."
+msgstr "Kifungo cha kusitisha sauti ya mfumo."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:12
+msgid "Binding to open the Home folder."
+msgstr "Kifungo cha kufungua folda ya Nyumbani."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:13
+msgid "Binding to pause playback."
+msgstr "Kifungo cha kusimamisha uchezaji."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:14
+msgid "Binding to raise the system volume."
+msgstr "Kifungo cha kuongeza sauti ya mfumo."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:15
+msgid "Binding to skip to next track."
+msgstr "Kifungo cha kuruka kwenye kidokezo kinachofuata."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:16
+msgid "Binding to skip to previous track."
+msgstr "Kifungo cha kuruka kwenye kidokezo cha awali."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:17
+msgid "Binding to start playback (or toggle play/pause)."
+msgstr "Kifungo cha kuanzisha uchezaji (au kubadilisha cheza/simama)."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:18
+msgid "Binding to stop playback."
+msgstr "Kifungo cha kuisisha uchezaji."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:19
+msgid "Binding to suspend the computer."
+msgstr "Kifungo cha kusimamisha kompyuta."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:20
+msgid "Eject"
+msgstr "Toa"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:21
+msgid "Home folder"
+msgstr "Folda ya Nyumbani"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:22
+msgid "Launch calculator"
+msgstr "Zindua kikokotoo"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:23
+msgid "Launch email client"
+msgstr "Zindua mteja wa barua pepe"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:24
+msgid "Launch help browser"
+msgstr "Zindua kivinjari cha msaada"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:25
+msgid "Launch media player"
+msgstr "Zindua mchezaji wa midia"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:26
+msgid "Launch web browser"
+msgstr "Zindua kivinjari ya wavuti"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:27
+msgid "Lock screen"
+msgstr "Funga skrini"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:28
+msgid "Log out"
+msgstr "Toka"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:29
+msgid "Next track"
+msgstr "Kidokezo kinachofuata"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:30
+msgid "Pause playback"
+msgstr "Simamisha uchezaji"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:31
+msgid "Play (or play/pause)"
+msgstr "Cheza (au cheza/simama)"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:32
+msgid "Previous track"
+msgstr "Kidokezo cha awali"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:33
+msgid "Search"
+msgstr "Tafuta"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:34
+msgid "Stop playback"
+msgstr "isha uchezaji"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:35
+msgid "Suspend"
+msgstr "Simamisha"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:36
+msgid "Volume down"
+msgstr "Punguza sauti"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:37
+msgid "Volume mute"
+msgstr "Sitisha sauti"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:38
+msgid "Volume step"
+msgstr "Hatua ya sauti"
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:39
+msgid "Volume step as percentage of volume."
+msgstr "Hatua ya sauti kama asilimia ya sauti."
+
+#: ../data/apps_gnome_settings_daemon_keybindings.schemas.in.h:40
+msgid "Volume up"
+msgstr "Ongeza sauti"
+
+#: ../data/apps_gnome_settings_daemon_screensaver.schemas.in.h:1
+msgid ""
+"Set to True to display a dialog when there are errors running the "
+"screensaver."
+msgstr ""
+"Weka kuwa Kweli kuonyesha maelezo wakati kuna makosa ya kuendesha "
+"skrini ya kinga."
+
+#: ../data/apps_gnome_settings_daemon_screensaver.schemas.in.h:2
+msgid "Set to True to run the screensaver at login."
+msgstr "Weka kuwa Kweli kuendesha skrini ya kinga wakati wa kuingia."
+
+#: ../data/apps_gnome_settings_daemon_screensaver.schemas.in.h:3
+msgid "Show startup errors"
+msgstr "Onyesha makosa ya kuanza"
+
+#: ../data/apps_gnome_settings_daemon_screensaver.schemas.in.h:4
+msgid "Start screensaver"
+msgstr "Anzisha skrini ya kinga"
+
+#: ../data/apps_gnome_settings_daemon_xrandr.schemas.in.h:1
+msgid ""
+"If a notification icon with display related things should be shown in the "
+"panel."
+msgstr ""
+"Ikiwa aina ya arifa ya kitu vinavyohusiana na onyesho vinapaswa kuonyeshwa "
+"katika paneli."
+
+#: ../data/apps_gnome_settings_daemon_xrandr.schemas.in.h:2
+msgid "Show Displays in Notification Area"
+msgstr "Onyesha Vionyesho katika Eneo la Arifa"
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:1
+msgid "Antialiasing"
+msgstr "Kupunguza maghayi"
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:2
+msgid "DPI"
+msgstr "DPI"
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:3
+msgid "Hinting"
+msgstr "Kujibia"
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:4
+msgid "RGBA order"
+msgstr "MPangilio wa RGBA"
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:5
+msgid ""
+"The order of subpixel elements on an LCD screen; only used when antialiasing "
+"is set to \"rgba\". Possible values are: \"rgb\" for red on left (most "
+"common), \"bgr\" for blue on left, \"vrgb\" for red on top, \"vbgr\" for red "
+"on bottom."
+msgstr ""
+"Utaratibu wa vipengele vya subpixel kwenye skrini ya LCD; inatumika tu "
+"wakati kupunguza maghayi imewekwa kuwa \"rgba\". Thamani zinazowezekana ni: "
+"\"rgb\" kwa nyekunde upande wa kushoto (ya kawaida zaidi), \"bgr\" kwa "
+"buluu upande wa kushoto, \"vrgb\" kwa nyekunde juu, \"vbgr\" kwa nyekunde "
+"chini."
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:6
+msgid ""
+"The resolution used for converting font sizes to pixel sizes, in dots per "
+"inch."
+msgstr ""
+"Ugutumi inayotumika kugeuza ukubwa wa fonti kwa ukubwa wa pikseli, katika "
+"vipimo kwa inchi."
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:7
+msgid ""
+"The type of antialiasing to use when rendering fonts. Possible values are: "
+"\"none\" for no antialiasing, \"grayscale\" for standard grayscale "
+"antialiasing, and \"rgba\" for subpixel antialiasing (LCD screens only)."
+msgstr ""
+"Aina ya kupunguza maghayi ya kutumia wakati wa kutoa fonti. Thamani "
+"zinazowezekana ni: \"none\" kwa hakuna kupunguza maghayi, \"grayscale\" kwa "
+"kupunguza maghayi ya kawaida ya kijivu, na \"rgba\" kwa kupunguza maghayi "
+"ya subpixel (skrini za LCD tu)."
+
+#: ../data/desktop_gnome_font_rendering.schemas.in.h:8
+msgid ""
+"The type of hinting to use when rendering fonts. Possible values are: \"none"
+"\" for no hinting, \"slight\" for basic, \"medium\" for moderate, and \"full"
+"\" for maximum hinting (may cause distortion of letter forms)."
+msgstr ""
+"Aina ya kujibia ya kutumia wakati wa kutoa fonti. Thamani zinazowezekana "
+"ni: \"none\" kwa hakuna kujibia, \"slight\" kwa msingi, \"medium\" kwa "
+" wastani, na \"full\" kwa kujibia kwa juu (inaweza sababisha ugondu wa "
+"maumbo ya herufi)."
+
+#: ../data/gnome-settings-daemon.desktop.in.in.h:1
+msgid "GNOME Settings Daemon"
+msgstr "Mhudumu wa Mipangilio ya GNOME"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:1
+msgid "Enable accessibility keyboard plugin"
+msgstr "Washa programu ndogo ya kibodi ya ufikivu"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:2
+msgid "Enable background plugin"
+msgstr "Washa programu ndogo ya usuli"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:3
+msgid "Enable clipboard plugin"
+msgstr "Washa programu ndogo ya ubao wa kunakili"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:4
+msgid "Enable font plugin"
+msgstr "Washa programu ndogo ya fonti"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:5
+msgid "Enable housekeeping plugin"
+msgstr "Washa programu ndogo ya usimamizi wa nyumba"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:6
+msgid "Enable keybindings plugin"
+msgstr "Washa programu ndogo ya viungo vya funguo"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:7
+msgid "Enable keyboard plugin"
+msgstr "Washa programu ndogo ya kibodi"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:8
+msgid "Enable media keys plugin"
+msgstr "Washa programu ndogo ya vinybo vya midia"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:9
+msgid "Enable mouse plugin"
+msgstr "Washa programu ndogo ya kibodi"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:10
+msgid "Enable screensaver plugin"
+msgstr "Washa programu ndogo ya skrini ya kinga"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:11
+msgid "Enable sound plugin"
+msgstr "Washa programu ndogo ya sauti"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:12
+msgid "Enable typing breaks plugin"
+msgstr "Washa programu ndogo ya mapumziko ya uandishi"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:13
+msgid "Enable xrandr plugin"
+msgstr "Washa programu ndogo ya xrandr"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:14
+msgid "Enable xrdb plugin"
+msgstr "Washa programu ndogo ya xrdb"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:15
+msgid "Enable xsettings plugin"
+msgstr "Washa programu ndogo ya xsettings"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:16
+msgid ""
+"Set to True to enable the housekeeping plugin, to prune transient file "
+"caches."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya usimamizi wa nyumba, kukata "
+"faili za muda za cache."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:17
+msgid "Set to True to enable the plugin to manage clipboard settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya ubao wa "
+"kunakili."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:18
+msgid "Set to True to enable the plugin to manage desktop background settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya usuli wa "
+"desktopi."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:19
+msgid "Set to True to enable the plugin to manage font settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya fonti."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:20
+msgid "Set to True to enable the plugin to manage keyboard settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya kibodi."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:21
+msgid "Set to True to enable the plugin to manage mouse settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya kibaba."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:22
+msgid "Set to True to enable the plugin to manage multimedia keys settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya vinybo "
+"vya multimedia."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:23
+msgid "Set to True to enable the plugin to manage screensaver settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya skrini "
+"ya kinga."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:24
+msgid "Set to True to enable the plugin to manage sound settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya sauti."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:25
+msgid ""
+"Set to True to enable the plugin to manage the accessibility keyboard "
+"settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya kibodi "
+"ya ufikivu."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:26
+msgid "Set to True to enable the plugin to manage the keybindings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia viungo vya funguo."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:27
+msgid "Set to True to enable the plugin to manage typing breaks."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mapumziko ya uandishi."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:28
+msgid "Set to True to enable the plugin to manage xrandr settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya xrandr."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:29
+msgid "Set to True to enable the plugin to manage xrdb settings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya xrdb."
+
+#: ../data/gnome-settings-daemon.schemas.in.h:30
+msgid "Set to True to enable the plugin to manage xsettings."
+msgstr ""
+"Weka kuwa Kweli kuwasha programu ndogo ya kusimamia mipangilio ya xsettings."
+
+#: ../gnome-settings-daemon/main.c:50
+msgid "Enable debugging code"
+msgstr "Washa msimbo wa kurekebisha"
+
+#: ../gnome-settings-daemon/main.c:51
+msgid "Don't become a daemon"
+msgstr "Usije kuwa mhudumu"
+
+#: ../gnome-settings-daemon/main.c:52
+msgid "GConf prefix from which to load plugin settings"
+msgstr "Kabla ya GConf ambayo kutoka kwenye kupakia mipangilio ya programu ndogo"
+
+#: ../plugins/a11y-keyboard/a11y-keyboard.gnome-settings-plugin.in.h:1
+msgid "Accessibility Keyboard"
+msgstr "Kibodi ya Ufikivu"
+
+#: ../plugins/a11y-keyboard/a11y-keyboard.gnome-settings-plugin.in.h:2
+msgid "Accessibility keyboard plugin"
+msgstr "Programu ndogo ya kibodi ya ufikivu"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:400
+#, c-format
+msgid "There was an error displaying help: %s"
+msgstr "Kuna hitilafu ya kuonyesha msaada: %s"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:526
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:596
+msgid "Do you want to activate Slow Keys?"
+msgstr "Unataka kuwasha Funjo za Polepole?"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:527
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:597
+msgid "Do you want to deactivate Slow Keys?"
+msgstr "Unataka kuzima Funjo za Polepole?"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:528
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:598
+msgid ""
+"You just held down the Shift key for 8 seconds.  This is the shortcut for "
+"the Slow Keys feature, which affects the way your keyboard works."
+msgstr ""
+"Umebonyeza kitufe cha Shift kwa sekunde 8. Hii ndani njia ya mkato kwa "
+"kigezo cha Funjo za Polepole, ambacho huathiri jinsi kibodi yako "
+"inavyofanya kazi."
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:554
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:697
+msgid "Don't activate"
+msgstr "Usianze"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:554
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:697
+msgid "Don't deactivate"
+msgstr "Usiimishe"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:560
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:703
+msgid "Activate"
+msgstr "Anzisha"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:560
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:703
+msgid "Deactivate"
+msgstr "Imisha"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:619
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:764
+msgid "Do_n't activate"
+msgstr "_Sianze"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:619
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:764
+msgid "Do_n't deactivate"
+msgstr "_Siimishe"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:622
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:767
+msgid "_Activate"
+msgstr "_Anzisha"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:622
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:767
+msgid "_Deactivate"
+msgstr "_Imisha"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:626
+msgid "Slow Keys Alert"
+msgstr "Kukumbusho wa Funjo za Polepole"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:666
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:738
+msgid "Do you want to activate Sticky Keys?"
+msgstr "Unataka kuwasha Funjo za Kuchomeka?"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:667
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:739
+msgid "Do you want to deactivate Sticky Keys?"
+msgstr "Unataka kuzima Funjo za Kuchomeka?"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:669
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:741
+msgid ""
+"You just pressed the Shift key 5 times in a row.  This is the shortcut for "
+"the Sticky Keys feature, which affects the way your keyboard works."
+msgstr ""
+"Umebonyeza kitufe cha Shift mara 5 mfululizo. Hii ndani njia ya mkato kwa "
+"kigezo cha Funjo za Kuchomeka, ambacho huathiri jinsi kibodi yako "
+"inavyofanya kazi."
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:671
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:743
+msgid ""
+"You just pressed two keys at once, or pressed the Shift key 5 times in a "
+"row.  This turns off the Sticky Keys feature, which affects the way your "
+"keyboard works."
+msgstr ""
+"Umebonyeza vidole viwili kwa wakati mmoja, au umebonyeza kitufe cha Shift "
+"mara 5 mfululizo. Hii zima kigezo cha Funjo za Kuchomeka, ambacho "
+"huathiri jinsi kibodi yako inavyofanya kazi."
+
+#: ../plugins/a11y-keyboard/gsd-a11y-keyboard-manager.c:771
+msgid "Sticky Keys Alert"
+msgstr "Kukumbusho wa Funjo za Kuchomeka"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:31
+msgid "Enable housekeeping plugin"
+msgstr "Washa programu ndogo ya usimamizi"
+
+#: ../data/gnome-settings-daemon.schemas.in.h:32
+msgid "Enable xrandr plugin"
+msgstr "Washa programu ndogo ya xrandr"
+
+#: ../plugins/xrandr/xrandr.gnome-settings-plugin.in.h:1
+msgid "Set up screen size and rotation settings"
+msgstr "Sanidi ukubwa wa skrini na mipangilio ya mzunguko"
+
+#: ../plugins/xrandr/xrandr.gnome-settings-plugin.in.h:2
+msgid "XRandR"
+msgstr "XRandR"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:419
+msgid "<i>Rotation not supported</i>"
+msgstr "<i>Mzunguko hautumika</i>"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:456
+#: ../plugins/xrandr/gsd-xrandr-manager.c:464
+msgid "The selected rotation could not be applied"
+msgstr "Mzunguko uliochaguliwa hauwezi kutumika"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:457
+msgid "An error occurred while configuring the screen"
+msgstr "Hitilafu ilitokea wakati wa kusanidi skrini"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:478
+msgid "Normal"
+msgstr "Kawaida"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:479
+msgid "Left"
+msgstr "Kushoto"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:480
+msgid "Right"
+msgstr "Kulia"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:481
+msgid "Upside Down"
+msgstr "Kugeuza chini"
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:600
+msgid "_Configure Display Settings ..."
+msgstr "_Sanidi Mipangilio ya Onyesho ..."
+
+#: ../plugins/xrandr/gsd-xrandr-manager.c:641
+msgid "Configure display settings"
+msgstr "Sanidi mipangilio ya onyesho"
+
+#: ../plugins/xrdb/gsd-xrdb-manager.c:255
+#: ../plugins/xrdb/gsd-xrdb-manager.c:324
+msgid "Cannot determine user's home directory"
+msgstr " Haiwezi kuamua folda ya nyumbani ya mtumiaji"
+
+#: ../plugins/xrdb/xrdb.gnome-settings-plugin.in.h:1
+msgid "Manage the X resource database"
+msgstr "Dhibiti hifadhi data ya rasilimali X"
+
+#: ../plugins/xrdb/xrdb.gnome-settings-plugin.in.h:2
+msgid "X Resource Database"
+msgstr "Hifadhi Data ya Rasilimali X"
+
+#: ../plugins/xsettings/gsd-xsettings-manager.c:609
+#, c-format
+msgid "GConf key %s set to type %s but its expected type was %s\n"
+msgstr "Kitufe cha GConf %s kimewekwa kwa aina %s lakini aina iliyotarajiwa ilikuwa %s\n"
+
+#: ../plugins/xsettings/xsettings.gnome-settings-plugin.in.h:1
+msgid "Manage X Settings"
+msgstr "Dhibiti Mipangilio ya X"
+
+#: ../plugins/xsettings/xsettings.gnome-settings-plugin.in.h:2
+msgid "X Settings"
+msgstr "Mipangilio ya X"
+
+#: ../plugins/sound/gsd-sound-manager.c:273
+#, c-format
+msgid "Couldn't load sound file %s as sample %s"
+msgstr " Haiwezi kupakia faili ya sauti %s kama mfano %s"
+
+#: ../plugins/sound/libsounds/sound-view.c:43
+msgid "Login"
+msgstr "Ingia"
+
+#: ../plugins/sound/libsounds/sound-view.c:44
+msgid "Logout"
+msgstr "Toka"
+
+#: ../plugins/sound/libsounds/sound-view.c:45
+msgid "Boing"
+msgstr "Boing"
+
+#: ../plugins/sound/libsounds/sound-view.c:46
+msgid "Siren"
+msgstr "Omo"
+
+#: ../plugins/sound/libsounds/sound-view.c:47
+msgid "Clink"
+msgstr "Klig"
+
+#: ../plugins/sound/libsounds/sound-view.c:48
+msgid "Beep"
+msgstr "Biip"
+
+#: ../plugins/sound/libsounds/sound-view.c:49
+msgid "No sound"
+msgstr "Hakuna sauti"
+
+#: ../plugins/sound/libsounds/sound-view.c:131
+msgid "Sound not set for this event."
+msgstr "Sauti haijawekwa kwa tukio hili."
+
+#: ../plugins/sound/libsounds/sound-view.c:140
+msgid ""
+"The sound file for this event does not exist.\n"
+"You may want to install the gnome-audio package for a set of default sounds."
+msgstr ""
+"Faili ya sauti kwa tukio hili haipo.\n"
+"Unaweza kutaka kusanidi kifurushi cha gnome-audio kwa seti ya sauti za "
+"chaguo-msingi."
+
+#: ../plugins/sound/libsounds/sound-view.c:151
+msgid "The sound file for this event does not exist."
+msgstr "Faili ya sauti kwa tukio hili haipo."
+
+#: ../plugins/sound/libsounds/sound-view.c:182
+msgid "Select Sound File"
+msgstr "Chagua Faili ya Sauti"
+
+#: ../plugins/sound/libsounds/sound-view.c:209
+#, c-format
+msgid "The file %s is not a valid wav file"
+msgstr "Faili %s si faili ya wav sahihi"
+
+#: ../plugins/sound/libsounds/sound-view.c:270
+msgid "Select sound file..."
+msgstr "Chagua faili ya sauti..."
+
+#: ../plugins/sound/libsounds/sound-view.c:372
+msgid "System Sounds"
+msgstr "Sauti za Mfumo"
+
+#: ../plugins/sound/sound.gnome-settings-plugin.in.h:1
+msgid "Sound"
+msgstr "Sauti"
+
+#: ../plugins/sound/sound.gnome-settings-plugin.in.h:2
+msgid "Sound plugin"
+msgstr "Programu ndogo ya sauti"
+
+#: ../plugins/typing-break/typing-break.gnome-settings-plugin.in.h:1
+msgid "Typing Break"
+msgstr "Mapumziko ya uandishi"
+
+#: ../plugins/typing-break/typing-break.gnome-settings-plugin.in.h:2
+msgid "Typing break plugin"
+msgstr "Programu ndogo ya mapumziko ya uandishi"
+
+#: ../plugins/mouse/gsd-mouse-manager.c:571
+msgid "Could not enable mouse accessibility features"
+msgstr " Haiwezi kuwasha vipengele vya ufikivu wa kibaba"
+
+#: ../plugins/mouse/gsd-mouse-manager.c:573
+msgid ""
+"Mouse accessibility requires mousetweaks to be installed on your system."
+msgstr ""
+"Ufikivu wa kibaba unahitaji mousetweaks iwe imewekwa kwenye mfumo wako."
+
+#: ../plugins/mouse/gsd-mouse-manager.c:576
+msgid "Mouse Preferences"
+msgstr "Mapendeleo ya kibaba"
+
+#: ../plugins/mouse/mouse.gnome-settings-plugin.in.h:1
+msgid "Mouse"
+msgstr "Kibaba"
+
+#: ../plugins/mouse/mouse.gnome-settings-plugin.in.h:2
+msgid "Mouse plugin"
+msgstr "Programu ndogo ya kibaba"
+
+#: ../plugins/screensaver/gsd-screensaver-manager.c:153
+#, c-format
+msgid ""
+"There was an error starting up the screensaver:\n"
+"\n"
+"%s\n"
+"\n"
+"Screensaver functionality will not work in this session."
+msgstr ""
+"Kuna hitilafu ya kuanzisha skrini ya kinga:\n"
+"\n"
+"%s\n"
+"\n"
+"Kazi ya skrini ya kinga haitafanya kazi katika kikao hiki."
+
+#: ../plugins/screensaver/gsd-screensaver-manager.c:162
+msgid "_Do not show this message again"
+msgstr "_Usionyeshe ujumbe huu tena"
+
+#: ../plugins/screensaver/screensaver.gnome-settings-plugin.in.h:1
+msgid "Screensaver"
+msgstr "Skrini ya Kinga"
+
+#: ../plugins/screensaver/screensaver.gnome-settings-plugin.in.h:2
+msgid "Screensaver plugin"
+msgstr "Programu ndogo ya skrini ya kinga"
+
+#: ../plugins/background/background.gnome-settings-plugin.in.h:1
+msgid "Background"
+msgstr "Usuli"
+
+#: ../plugins/background/background.gnome-settings-plugin.in.h:2
+msgid "Background plugin"
+msgstr "Programu ndogo ya usuli"
+
+#: ../plugins/clipboard/clipboard.gnome-settings-plugin.in.h:1
+msgid "Clipboard"
+msgstr "Ubao wa kunakili"
+
+#: ../plugins/clipboard/clipboard.gnome-settings-plugin.in.h:2
+msgid "Clipboard plugin"
+msgstr "Programu ndogo ya ubao wa kunakili"
+
+#: ../plugins/font/font.gnome-settings-plugin.in.h:1
+msgid "Font"
+msgstr "Fonti"
+
+#: ../plugins/font/font.gnome-settings-plugin.in.h:2
+msgid "Font plugin"
+msgstr "Programu ndogo ya fonti"
+
+#: ../plugins/font/gsd-font-manager.c:207
+#, c-format
+msgid ""
+"Cannot create the directory \"%s\".\n"
+"This is needed to allow changing the mouse pointer theme."
+msgstr ""
+"Haiwezi kuunda saraka \"%s\".\n"
+"Hii inahitajika kuruhusu kubadilisha mandhari ya kioo cha kibaba."
+
+#: ../plugins/font/gsd-font-manager.c:230
+#, c-format
+msgid ""
+"Cannot create the directory \"%s\".\n"
+"This is needed to allow changing cursors."
+msgstr ""
+"Haiwezi kuunda saraka \"%s\".\n"
+"Hii inahitajika kuruhusu kubadilisha viungo."
+
+#: ../plugins/keybindings/gsd-keybindings-manager.c:190
+#, c-format
+msgid "Key binding (%s) is incomplete"
+msgstr "Kifungo cha funguo (%s) hakamiliki"
+
+#: ../plugins/keybindings/gsd-keybindings-manager.c:222
+#, c-format
+msgid "Key binding (%s) is invalid"
+msgstr "Kifungo cha funguo (%s) si sahihi"
+
+#: ../plugins/keybindings/gsd-keybindings-manager.c:409
+#, c-format
+msgid ""
+"Error while trying to run (%s)\n"
+"which is linked to the key (%s)"
+msgstr ""
+"Hitilafu wakati wa kujaribu kuendesha (%s)\n"
+" ambayo imeunganishwa na kitufe (%s)"
+
+#: ../plugins/keybindings/keybindings.gnome-settings-plugin.in.h:1
+msgid "Keybindings"
+msgstr "Viungo vya Funguo"
+
+#: ../plugins/keybindings/keybindings.gnome-settings-plugin.in.h:2
+msgid "Keybindings plugin"
+msgstr "Programu ndogo ya viungo vya funguo"
+
+#: ../plugins/keyboard/keyboard.gnome-settings-plugin.in.h:1
+msgid "Keyboard"
+msgstr "Kibodi"
+
+#: ../plugins/keyboard/keyboard.gnome-settings-plugin.in.h:2
+msgid "Keyboard plugin"
+msgstr "Programu ndogo ya kibodi"
+
+#: ../plugins/keyboard/modmap-dialog.glade.h:1
+msgid "A_vailable files:"
+msgstr "Faili zinazopatikana:"
+
+#: ../plugins/keyboard/modmap-dialog.glade.h:2
+msgid "Do _not show this warning again."
+msgstr "_Usionyeshe onyo hili tena."
+
+#: ../plugins/keyboard/modmap-dialog.glade.h:3
+msgid "Load modmap files"
+msgstr "Pakia faili za modmap"
+
+#: ../plugins/keyboard/modmap-dialog.glade.h:4
+msgid "Would you like to load the modmap file(s)?"
+msgstr "Unataka kupakia faili za modmap?"
+
+#: ../plugins/keyboard/modmap-dialog.glade.h:5
+msgid "_Load"
+msgstr "_Pakia"
+
+#: ../plugins/keyboard/modmap-dialog.glade.h:6
+msgid "_Loaded files:"
+msgstr "Faili zilizopakiwa:"
+
+#: ../plugins/media-keys/gsd-media-keys-manager.c:183
+msgid ""
+"Could not get default terminal. Verify that your default terminal command is "
+"set and points to a valid application."
+msgstr ""
+"Haiwezi kupata terminali chaguo-msingi. Thibitisha kuwa amri yako ya "
+"terminali chaguo-msingi imewekwa na inaonyesha kwenye programu sahihi."
+
+#: ../plugins/media-keys/gsd-media-keys-manager.c:223
+#, c-format
+msgid ""
+"Couldn't execute command: %s\n"
+"Verify that this is a valid command."
+msgstr ""
+"Haiwezi kutekeleza amri: %s\n"
+"Thibitisha kuwa hii ni amri sahihi."
+
+#: ../plugins/media-keys/gsd-media-keys-manager.c:239
+msgid ""
+"Couldn't put the machine to sleep.\n"
+"Verify that the machine is correctly configured."
+msgstr ""
+"Haiwezi kulaza kompyuta.\n"
+"Thibitisha kuwa kompyuta imesanidiwa vizuri."
+
+#: ../plugins/media-keys/media-keys.gnome-settings-plugin.in.h:1
+msgid "Media keys"
+msgstr "Vinybo vya Midia"
+
+#: ../plugins/media-keys/media-keys.gnome-settings-plugin.in.h:2
+msgid "Media keys plugin"
+msgstr "Programu ndogo ya vinybo vya midia"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.c:899
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:4
+msgid "Universal Access Preferences"
+msgstr "Mapendeleo ya Ufikivu wa Kawaida"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:1
+msgid "Enhance _contrast in colors"
+msgstr "_Ongeza tofauti ya rangi"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:2
+msgid "Make _text larger and easier to read"
+msgstr "Fanya maandishi makubwa na rahisi kusoma"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:3
+msgid "Press and _hold keys to accept them (Slow Keys)"
+msgstr "Bonyeza na _shika vidole kuyakubali (Funjo za Polepole)"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:5
+msgid "Use on-screen _keyboard"
+msgstr "Tumia kibodi _ya skrini"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:6
+msgid "Use screen _magnifier"
+msgstr "Tumia _kuk坦ja skrini"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:7
+msgid "Use screen _reader"
+msgstr "Tumia _somaji ya skrini"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:8
+msgid "_Ignore duplicate keypresses (Bounce Keys)"
+msgstr "_Puuza vidole vilivyorudiwa (Funjo za Kuruka)"
+
+#: ../plugins/a11y-keyboard/gsd-a11y-preferences-dialog.glade.h:9
+msgid "_Press keyboard shortcuts one key at a time (Sticky Keys)"
+msgstr "_Bonyeza viharaka vya kibodi kidole kwa wakati (Funjo za Kuchomeka)"
+
+#: ../plugins/dummy/dummy.gnome-settings-plugin.in.h:1
+msgid "Dummy"
+msgstr "Kigezo"
+
+#: ../plugins/dummy/dummy.gnome-settings-plugin.in.h:2
+msgid "Dummy plugin"
+msgstr "Programu ndogo ya kigezo"
+
